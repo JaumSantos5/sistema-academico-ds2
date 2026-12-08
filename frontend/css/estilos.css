@@ -150,3 +150,39 @@ pre {
 #botao-limpar:hover {
   background: #475569;
 }
+
+.botoes-formulario {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}  
+
+.botao-secundario {
+  background: #64748b;
+}
+
+.botao-secundario:hover {
+  background: #475569;
+}
+
+.acoes-tabela {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.acoes-tabela button {
+  padding: 7px 10px;
+}
+
+.botao-editar {
+  background: #0369a1;
+}
+
+.botao-excluir {
+  background: #b91c1c;
+}
+
+.botao-excluir:hover {
+  background: #991b1b;
+}
